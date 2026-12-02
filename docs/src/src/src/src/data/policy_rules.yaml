@@ -1,0 +1,12 @@
+approved_ai_tools:
+  - approved-assistant.example
+
+high_risk_tags:
+  - pii_contact
+  - external_upload_meta
+  - broad_oauth_scope
+
+weights:
+  unapproved_ai: 50
+  high_risk_tag: 35
+  missing_retention: 15

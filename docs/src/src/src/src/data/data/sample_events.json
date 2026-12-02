@@ -1,0 +1,18 @@
+[
+  {
+    "event_id": "evt-1001",
+    "timestamp": "2026-12-01T09:10:00Z",
+    "actor_role": "marketing",
+    "app_or_domain": "unlisted-ai-writer.example",
+    "scope_or_tag": "external_upload_meta",
+    "has_retention_policy": false
+  },
+  {
+    "event_id": "evt-1002",
+    "timestamp": "2026-12-01T09:25:00Z",
+    "actor_role": "operations",
+    "app_or_domain": "approved-assistant.example",
+    "scope_or_tag": "standard_read",
+    "has_retention_policy": true
+  }
+]
